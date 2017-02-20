@@ -1,10 +1,10 @@
 ## Installation
 
-check [Frameworks](https://github.com/nonlinear/canvas/wiki/Frameworks#bootstrap)
+check [Frameworks](Frameworks#bootstrap)
 
 ## Snippets
 
-([check installation rules](https://github.com/nonlinear/canvas/wiki/Snippets))
+([check installation rules](Snippets))
 
 |Shortcut|Variables|
 |---|---|
