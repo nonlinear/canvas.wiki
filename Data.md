@@ -1,0 +1,1 @@
+explain how to install snippets and why.
