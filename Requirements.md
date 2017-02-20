@@ -8,4 +8,4 @@
 ## Optional
 
 - [Sublime Text](http://www.sublimetext.com)
-- [Install Snippets](Snippets.md)
+- [Install Snippets](Snippets)

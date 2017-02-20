@@ -1,24 +1,21 @@
-Welcome to the gulp wiki!
+## Installation
 
-## installation
-
-- make sure `gulp` is not running
-- run `gulp bootstrap`
-- run `gulp` again
-- (to uninstall, do the same, but run `gulp no-bootstrap` instead)
+check [Frameworks](https://github.com/nonlinear/canvas/wiki/Frameworks#bootstrap)
 
 ## Snippets
+
+([check installation rules](https://github.com/nonlinear/canvas/wiki/Snippets))
 
 |Shortcut|Variables|
 |---|---|
 |`bt-alert`|info, success, warning, danger, and close true/false|
-|`bt-badge`|lorem|
-|`bt-button`|lorem|
-|`bt-collapse`|lorem|
-|`bt-dropdown`|lorem|
-|`bt-grid`|lorem|
-|`bt-label`|lorem|
-|`bt-modal`|lorem|
-|`bt-popover`|lorem|
-|`bt-tabs`|lorem|
-|`bt-tooltip`|lorem|
+|`bt-badge`|content|
+|`bt-button`|button or button group|
+|`bt-collapse`|panel or panel group|
+|`bt-dropdown`|trigger, 1st to 3r option, title and link|
+|`bt-grid`|xs|md|lg, number, content|
+|`bt-label`|content, type|
+|`bt-modal`|trigger or window|
+|`bt-popover`|title, content, trigger, placement|
+|`bt-tabs`|tabs ID, titles and content (defaults to 3)|
+|`bt-tooltip`|title, trigger, placement|

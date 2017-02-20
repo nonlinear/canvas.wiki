@@ -1,4 +1,5 @@
-Using [Sublime Text](http://www.sublimetext.com)? I strongly suggest you to install [canvas snippets](http://nonlinear.github.io/snippets).
+## Requirements
+- [Sublime Text](http://www.sublimetext.com) (2 or 3)
 
 ## Install Snippets
 
