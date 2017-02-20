@@ -10,3 +10,4 @@ git remote rename origin upstream
 git remote add origin (paste HTTPS here)
 git push origin master
 ```
+1. Run `gulp` on your project folder, and it will create a server and open in a browser.

@@ -1,4 +1,4 @@
-[animate](https://daneden.github.io/animate.css/) provides pre-made CSS animations and Transitions.
+[Animate](https://daneden.github.io/animate.css/) provides pre-made CSS animations and Transitions.
 
 ## Install
 - stop running `gulp` on your canvas project
