@@ -31,7 +31,4 @@ Variables are, in order:
 |lines-vert|`lines-vert-a`, `lines-vert-b`, `lines-vert-c`|
 |cross|`cross-a`, `cross-b`, `cross-c`|
 |cross-thin|`cross-thin-a`, `cross-thin-b`, `cross-thin-c`|
-|candy|`candy-a`, `candy-b`, `candy-c`|
 |dots|`dots-a`, `dots-b`, `dots-c`|
-|noise|`noise-a`, `noise-b`, `noise-c`|
-|grid|`grid-a`|
