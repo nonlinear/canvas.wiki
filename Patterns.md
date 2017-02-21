@@ -1,12 +1,17 @@
 Patterns are an extension of [patternbolt](http://buseca.github.io/patternbolt) project.
 
+|snippet|description|
+|---|---|
+|`pattern`|pattern mixin|
+|`knockout`|Applies pattern effects on text|
+
 Variables are, in order:
 - `$pattern` (see below)
 - `$size` (in px)
 - `$background-color`
 - `$foreground-color`
-- `$background-alpha`
-- `$foreground-alpha`
+- `$background-alpha` (default 1)
+- `$foreground-alpha` (default 1)
 
 |type|snippets|
 |---|---|
@@ -20,6 +25,3 @@ Variables are, in order:
 |dots|`dots-a`, `dots-b`, `dots-c`|
 |noise|`noise-a`, `noise-b`, `noise-c`|
 |grid|`grid-a`|
-
-|snippet|description|
-|`knockout`|Applies pattern effects on text|
