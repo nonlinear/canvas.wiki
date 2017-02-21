@@ -1,5 +1,15 @@
 Patterns are an extension of [patternbolt](http://buseca.github.io/patternbolt) project.
 
+## Install
+- stop running `gulp` on your canvas project
+- run `gulp patterns`
+- run `gulp` again
+
+## Uninstall
+- stop running `gulp` on your canvas project
+- run `gulp no-patterns`
+- run `gulp` again
+
 |snippet|description|
 |---|---|
 |`pattern`|pattern mixin|
@@ -10,10 +20,10 @@ Variables are, in order:
 - `$size` (in px)
 - `$background-color`
 - `$foreground-color`
-- `$background-alpha` (default 1)
-- `$foreground-alpha` (default 1)
+- `$background-alpha` (defaults to 1)
+- `$foreground-alpha` (defaults to 1)
 
-|type|snippets|
+|type|pattern|
 |---|---|
 |lines|`lines-a`, `lines-b`, `lines-c`|
 |lines-down|`lines-down-a`, `lines-down-b`, `lines-down-c`|
