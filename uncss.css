@@ -1,0 +1,10 @@
+unCSS compares your generated `style.css` file against all HTML files on your `dist/` folder, and removes all unused rules, reducing your file size by A LOT.
+
+To use it, simply run `gulp uncss`.
+
+## Troubleshooting
+- uncss is a one-off operation: If you edit your sass files, it will be overwriten.
+- since it compares html agains css, any js that adds classes will be excluded. For uncss to ignore it:
+   - go to `gulp/config.js`
+   - find `uncss` `ignore` list
+   - add main class to it
