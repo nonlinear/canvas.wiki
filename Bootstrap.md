@@ -1,10 +1,10 @@
 ## Installation
 
-check [Frameworks](Frameworks#bootstrap)
+check [Frameworks](frameworks#bootstrap)
 
 ## Snippets
 
-([check installation rules](Snippets))
+([check installation rules](snippets))
 
 |Shortcut|Variables|
 |---|---|

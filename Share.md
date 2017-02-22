@@ -1,4 +1,4 @@
-Make sure you have [snippets](Snippets) installed.
+Make sure you have [snippets](snippets) installed.
 
 |Snippet|Description|
 |---|---|
