@@ -4,6 +4,18 @@ Page reloads automatically if any `app/data/*.json` file is edited. To create a 
 
 It fails gracefully: Any file with incorrect syntax is discarded in the generated one, with an error notification.
 
+## Defaul JSON files
+
+- `about.json`: your project name, URL, author and google analytics
+- `countries.json`: list of countries with code
+- `industries.json`: sample industries, for prototyping
+- `languages.json`: list of all languages, with code and native name
+- `months.json`: all 12 months. why repeat yourself?
+- `states.json`: US states, with codes
+- `talks.json`: sample conversations, for prototyping
+- `users.json`: sample users, for prototyping
+- `years.json`: list of years, from 1960 to 2017
+
 ## Snippets
 
 ([check installation rules](snippets))
