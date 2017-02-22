@@ -2,12 +2,12 @@
 
 ## Install
 - stop running `gulp` on your canvas project
-- run `gulp animate`
+- run `gulp animation`
 - run `gulp` again
 
 ## Uninstall
 - stop running `gulp` on your canvas project
-- run `gulp no-animate`
+- run `gulp no-animation`
 - run `gulp` again
 
 ## Transition Snippets

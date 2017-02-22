@@ -1,0 +1,3 @@
+- run `gulp toggle`
+- make sure you have (snippets)[snippets] running, then type `toggle`
+- to uninstall, run `gulp no-toggle`
