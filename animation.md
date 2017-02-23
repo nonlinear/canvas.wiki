@@ -14,6 +14,7 @@
 
 |snippet|variables|
 |---|---|
+|`transition`|smooth transitions|
 |`rotate`|variable is the degree (just number)|
 |`scale`|1 is normal, 1+ (1.2, 1.3) scales up, 1- (.5, .7) scales down|
 |`skew`|variable is degree|

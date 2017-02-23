@@ -20,4 +20,4 @@ It fails gracefully: Any file with incorrect syntax is discarded in the generate
 
 ([check installation rules](snippets))
 
-Use `for` snippet for a basic loop, learn more on [nunjucks documentation](https://mozilla.github.io/nunjucks/templating.html#for)
+Use `loop` snippet for a basic loop, learn more on [nunjucks documentation](https://mozilla.github.io/nunjucks/templating.html#for)

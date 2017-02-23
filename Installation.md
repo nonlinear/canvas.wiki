@@ -4,7 +4,8 @@
 1. Go to your project folder on terminal and type
     1. `npm install` (It will take a while)
     1.  Install bower components with `bower install`
-1. Create a new repository on github, copy the `HTTPS:` url, then type:
+1. (Create a new repository)[https://github.com/new] on github
+1. copy the `HTTPS:` url, then type:
 ```
 git remote rename origin upstream
 git remote add origin (paste HTTPS here)
