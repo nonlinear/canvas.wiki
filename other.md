@@ -12,6 +12,7 @@
 |---|---|
 |`country`|Countries select (with code)|
 |`industry`|Sample industries select|
+|`language`|Language select|
 |`month`|Months of the year select|
 |`state`|US States select|
 |`talks`|Sample talks|
