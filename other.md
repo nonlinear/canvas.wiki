@@ -10,19 +10,19 @@
 
 |Data Snippets||
 |---|---|
-|country`|Countries select (with code)|
-|industry`|Sample industries select|
-|month`|Months of the year select|
-|state`|US States select|
-|talks`|Sample talks|
-|year`|Year select|
+|`country`|Countries select (with code)|
+|`industry`|Sample industries select|
+|`month`|Months of the year select|
+|`state`|US States select|
+|`talks`|Sample talks|
+|`year`|Year select|
 
 |Gulp Snippets||
 |---|---|
-|include`|pending|
-|lang`|pending|
-|require`|pending|
-|task`|pending|
+|`include`|pending|
+|`lang`|pending|
+|`require`|pending|
+|`task`|pending|
 
 Meta Snippets||
 |---|---|
