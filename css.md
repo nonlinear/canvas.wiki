@@ -2,7 +2,7 @@
 
 ([check installation rules](snippets))
 
-|Useful CSS Snippets|
+|Useful CSS Snippets||
 |---|---|
 |`find`|adds ugly border on object, good to ensure you are touching the right object|
 |`border-box`|reverts borderbox so margin and padding counts in, not out|
@@ -13,10 +13,10 @@
 |`opacity`|0 to 100|
 |`reset`|all, margin, padding, border, bg, list, select, shadow, outline, shadow-text, number|
 |`clearfix`|adds latest clearfix hack on object|
-<!-- |`scroll-hint`|adds shadow on scrolls| -->
+|`scroll-hint`|adds shadow on scrolls|
 
 
-|Responsive Snippets|description|
+|Responsive Snippets||
 |---|---|
 |`media`|media query for major devices, or pixels (min/max)|
 |`orientation`|media query for orientation|
@@ -27,7 +27,7 @@
 To use it, type `family` and choose from the following options:
 `after-first`, `all-but-first-last`, `all-but`, `at-least`, `at-most`, `between`, `even-between`, `even`, `every`, `first-child`, `first-last`, `first-of`, `first`, `from-end`, `from-first-last`, `in-between`, `last-child`, `last-of`, `last`, `middle`, `n-between`, `not-unique`, `odd-between`, `odd`, `unique`
 
-|Color Snippets|
+|Color Snippets||
 |---|---|
 |`analogous`|gets color analogous to variable|
 |`complementary`|gets color complementary to variable|
@@ -36,21 +36,13 @@ To use it, type `family` and choose from the following options:
 |`darken`|darken color (by percent)|
 |`lighten`|lighten color (by percent)|
 
-|Typography Snippets|
+|Typography Snippets||
 |---|---|
-ellipsis`|description|
-font-face`|description|
-hide-text`|description|
-monospace-01`|description|
-sans-01`|description|
-sans-02`|description|
-sans-03`|description|
-sans-04`|description|
-sans-05`|description|
-sans-06`|description|
-serif-01`|description|
-serif-02`|description|
-serif-03`|description|
-serif-04`|description|
-slab-01`|description|
-word-wrap`|description|
+|`ellipsis`|adds ...|
+|`font-face`|assigns font to CSS (default position is `app/fonts`, check (fontgen)[fontgen] for more|
+|`hide-text`|hides text|
+|`monospace-01`|default monospace fonts|
+|`sans`|default sans-serif fonts|
+|`serif`|default serif fonts|
+|`slab`|default slab fonts|
+|`word-wrap`|wraps text|
