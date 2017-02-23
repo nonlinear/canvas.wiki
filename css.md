@@ -39,7 +39,7 @@ To use it, type `family` and choose from the following options:
 |Typography Snippets||
 |---|---|
 |`ellipsis`|adds ...|
-|`font-face`|assigns font to CSS (default position is `app/fonts`, check (fontgen)[fontgen] for more|
+|`font-face`|assigns font to CSS (default position is `app/fonts`, check [fontgen](fontgen) for more|
 |`hide-text`|hides text|
 |`monospace-01`|default monospace fonts|
 |`sans`|default sans-serif fonts|
