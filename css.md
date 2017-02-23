@@ -33,7 +33,7 @@ Scopes are `max` (from number to smaller) to `min` (until number)
 
 First variable can be `ipad`, `iphone6`, `iphone5`, `iphone4`.
 
-Scopes are `strict` (apply __only__ to device), `landscape (apply to landscape breakpoint and smaller), `portrait` (apply to portrait breakpoint and smaller).
+Scopes are `strict` (apply __only__ to device), `landscape` (apply to landscape breakpoint and smaller), `portrait` (apply to portrait breakpoint and smaller).
 
 [Family](https://lukyvj.github.io/family.scss/) simplifies selection of objects on a list.
 
