@@ -7,8 +7,8 @@ GitHub pages is a free service.
 ## Usage
 
 - To publish your distribution file, just run `gulp publish` and it will:
-   - (unCSS)[uncss] your file
-   - add (inline css)[inlinecss] rules to any `mail-*.html` file (for proper email template)
+   - [unCSS](uncss) your file
+   - add [inline css](inlinecss) rules to any `mail-*.html` file (for proper email template)
    - push `./dist` folder to `gh-pages` branch (with timestamp as commit)
 
 ## Limitations and troubleshooting

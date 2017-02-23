@@ -2,33 +2,28 @@
 
 ([check installation rules](snippets))
 
+|HTML Snippets||
+|---|---|
+|`redirect`|meta for page redirect|
+|`viewport`|meta for viewport (no zoom)|
+|`html`|base HTML|
 
-HTML Snippets
+|Data Snippets||
+|---|---|
+|country`|Countries select (with code)|
+|industry`|Sample industries select|
+|month`|Months of the year select|
+|state`|US States select|
+|talks`|Sample talks|
+|year`|Year select|
 
-redirect.sublime-snippet
-viewport.sublime-snippet
-|`html-HTML.sublime-snippet
-|`if`|description|
+|Gulp Snippets||
+|---|---|
+|include`|pending|
+|lang`|pending|
+|require`|pending|
+|task`|pending|
 
-Data Snippets
-
-country.sublime-snippet
-industry.sublime-snippet
-month.sublime-snippet
-state.sublime-snippet
-talks.sublime-snippet
-year.sublime-snippet
-
-
-
-Gulp Snippets
-
-include.sublime-snippet
-lang.sublime-snippet
-require.sublime-snippet
-task.sublime-snippet
-
-`snippet`
-
-
-
+Meta Snippets||
+|---|---|
+|`snippet`|a snippet to create snippets. (Check tutorial)[http://www.nonlinear.nyc/snippets/] first.|

@@ -1,4 +1,4 @@
-(FontAwesome)[https://fortawesome.github.io/Font-Awesome/] is an icon-font with all sort of icons you can think of. It has more icons that anyone can remember, so make sure to browse options.
+[FontAwesome](https://fortawesome.github.io/Font-Awesome/) is an icon-font with all sort of icons you can think of. It has more icons that anyone can remember, so make sure to browse options.
 
 ## Install
 - stop running `gulp` on your canvas project

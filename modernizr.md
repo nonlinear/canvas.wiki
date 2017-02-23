@@ -1,5 +1,5 @@
-- (Features detected by Modernizr)[https://modernizr.com/docs]
-- (Detectizr)[https://baris.aydinoglu.info/Detectizr/]
+- [Features detected by Modernizr](https://modernizr.com/docs)
+- [Detectizr](https://baris.aydinoglu.info/Detectizr/)
 
 Most popular detections:
 - `mac`

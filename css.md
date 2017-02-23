@@ -14,6 +14,7 @@
 |`reset`|all, margin, padding, border, bg, list, select, shadow, outline, shadow-text, number|
 |`clearfix`|adds latest clearfix hack on object|
 |`scroll-hint`|adds shadow on scrolls|
+|`if`|if/else SASS rules|
 
 
 |Responsive Snippets||
@@ -22,7 +23,7 @@
 |`orientation`|media query for orientation|
 |`for`|quick media query for major devices|
 
-(Family)[https://lukyvj.github.io/family.scss/] simplifies selection of objects on a list.
+[Family](https://lukyvj.github.io/family.scss/) simplifies selection of objects on a list.
 
 To use it, type `family` and choose from the following options:
 `after-first`, `all-but-first-last`, `all-but`, `at-least`, `at-most`, `between`, `even-between`, `even`, `every`, `first-child`, `first-last`, `first-of`, `first`, `from-end`, `from-first-last`, `in-between`, `last-child`, `last-of`, `last`, `middle`, `n-between`, `not-unique`, `odd-between`, `odd`, `unique`
