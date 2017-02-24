@@ -1,5 +1,5 @@
 1. Go to where you want your project to be in terminal, and type
-    `git clone https://github.com/toolbox-nyc/gulp`
+    `git clone https://github.com/nonlinear/canvas`
 1. Rename `gulp` folder to your project name
 1. Go to your project folder on terminal and type
     1. `npm install` (It will take a while)
