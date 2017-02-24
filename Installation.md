@@ -16,4 +16,4 @@ git push origin master
 
 If when you run `gulp`, `sass` explodes on your face, try to install sass separately (`npm install gulp-sass`) and run `gulp` again.
 
-If by any means it still doesn't work, contact me [via email](info@nicholasfrota.com) or [twitter](http://twitter.com/nonlinear) and I can help you out. For real.
+If by any means it still doesn't work, contact me [via email](mailto:info@nicholasfrota.com?subject=Nonlinear Canvas) or [twitter](http://twitter.com/nonlinear) and I can help you out. For real.
