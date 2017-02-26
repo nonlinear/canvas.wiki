@@ -27,4 +27,4 @@
 
 Meta Snippets||
 |---|---|
-|`snippet`|a snippet to create snippets. (Check tutorial)[http://www.nonlinear.nyc/snippets/] first.|
+|`snippet`|a snippet to create snippets. [Check tutorial](http://www.nonlinear.nyc/snippets/) first.|
