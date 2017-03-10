@@ -1,1 +1,1 @@
-josh, add canvas errors here, be as detailed as possible, and i'll squash them one by one.
+aaa
