@@ -1,2 +1,2 @@
 - [nonlinear.nyc/canvas](http://nonlinear.nyc/canvas)
-- errors? questions? contact me [via email](mailto:info@nicholasfrota.com?subject=Nonlinear Canvas) or [twitter](http://twitter.com/nonlinear) and I can help you out. For real.
+- errors? questions? contact me at info@nicholasfrota.com or [twitter](http://twitter.com/nonlinear) and I can help you out. For real.

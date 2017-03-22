@@ -11,7 +11,7 @@ Most popular detections:
 - `chrome`
 - `ie`
 - `safari`
--`touch`
+- `touch`
 
 ## Snippets
 
